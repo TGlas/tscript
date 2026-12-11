@@ -545,7 +545,8 @@ export class TScript {
 			if (
 				ret.indexOf(".") < 0 &&
 				ret.indexOf("e") < 0 &&
-				ret.indexOf("E") < 0
+				ret.indexOf("E") < 0 &&
+				Number.isFinite(arg.value.b)
 			)
 				ret += ".0";
 			return ret;
